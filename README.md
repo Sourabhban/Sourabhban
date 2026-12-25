@@ -10,8 +10,6 @@ From December 2025 to March 2026 I was a full stack developer intern at Bambhari
 
 **[Late Delivery Analysis](https://github.com/Sourabhban/late-delivery-analysis)** - Analysis of 96,203 e-commerce orders from the Olist dataset to see why deliveries are late. Has a Streamlit dashboard and a scikit-learn model for predicting late orders. Python, SQL, Pandas.
 
-**[BookLoop](https://github.com/Sourabhban/bookloop)** - Textbook sharing app for college students. Upload a photo of the cover and Gemini fills in the title, author and subject. React, TypeScript, Express.
-
 **[Recipe Finder](https://github.com/Sourabhban/Recipe-finder)** - Recipe search on TheMealDB API with cuisine filter and saved favourites. Plain JavaScript. [Try it](https://sourabhban.github.io/Recipe-finder/)
 
 **[SQL Quiz](https://github.com/Sourabhban/SQL-Quiz-Mania)** - Quiz app with 370 SQL questions, a score counter and a progress bar. Plain JavaScript. [Try it](https://sourabhban.github.io/SQL-Quiz-Mania/)
@@ -19,7 +17,7 @@ From December 2025 to March 2026 I was a full stack developer intern at Bambhari
 ### What I work with
 
 - Languages: Python, JavaScript, TypeScript, SQL
-- Backend: FastAPI, Flask, Node.js, Express
+- Backend: FastAPI, Flask
 - Frontend: React, Tailwind CSS, Bootstrap
 - GenAI: LangChain, RAG, ChromaDB, Gemini API, Vertex AI
 - Databases: MySQL, PostgreSQL, MongoDB, SQLite
